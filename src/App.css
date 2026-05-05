@@ -1,0 +1,309 @@
+/* App.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: linear-gradient(135deg, #1a213f 0%, #3d205b 100%);
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.navbar {
+  background: white;
+  border-radius: 12px;
+  padding: 15px 30px;
+  margin-bottom: 30px;
+  display: flex;
+  gap: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #151e44;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.nav-link:hover {
+  background: #1c254d;
+  color: white;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+/* Converter styles */
+.converter-container h1,
+.rates-container h1 {
+  color: #121212;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.base-currency-setting {
+  background: #f7f9fc;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.base-currency-setting label {
+  font-weight: 600;
+  color: #555;
+}
+
+.hint {
+  color: #999;
+  font-size: 12px;
+}
+
+.converter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 500;
+}
+
+.amount-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  transition: border-color 0.3s;
+}
+
+.amount-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.currency-group {
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.currency-box {
+  flex: 1;
+}
+
+.currency-box label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 500;
+}
+
+.currency-select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 16px;
+  background: white;
+  cursor: pointer;
+  
+}
+
+.swap-button {
+  background: #1b2552;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.swap-button:hover {
+  background: #2c1048;
+  transform: scale(1.05);
+}
+
+.result {
+  background: linear-gradient(135deg, #19265e 0%, #2b1144 100%);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+}
+
+.result-label {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.result-value {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.rate-info {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Rates styles */
+.rates-header {
+  margin-bottom: 20px;
+}
+
+.base-info {
+  color: #666;
+  margin-top: 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.update-time {
+  color: #999;
+  font-size: 12px;
+}
+
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.rates-table {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 100px;
+  background: #f7f9fc;
+  padding: 15px;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 100px;
+  padding: 12px 16px;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+  transition: background 0.3s;
+}
+
+.table-row:hover {
+  background: #f7f9fc;
+}
+
+.currency-code {
+  font-weight: 600;
+  color: #333;
+  margin-right: 10px;
+}
+
+.currency-name {
+  font-size: 12px;
+  color: #999;
+}
+
+.col-rate {
+  font-weight: 500;
+  color: #333;
+}
+
+.favorite-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #ddd;
+  transition: color 0.3s;
+}
+
+.favorite-btn.active {
+  color: #ffc107;
+}
+
+.favorite-btn:hover {
+  transform: scale(1.1);
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  font-size: 16px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+  
+  .currency-group {
+    flex-direction: column;
+  }
+  
+  .swap-button {
+    align-self: center;
+    transform: rotate(90deg);
+  }
+  
+  .swap-button:hover {
+    transform: rotate(90deg) scale(1.05);
+  }
+  
+  .table-header,
+  .table-row {
+    grid-template-columns: 1fr 0.8fr 60px;
+    gap: 10px;
+  }
+  
+  .currency-name {
+    display: block;
+    margin-top: 4px;
+  }
+}
